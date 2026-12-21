@@ -21,13 +21,18 @@ That link always gets the newest version. You can also download `RemoteLauncher.
 [Releases](https://github.com/ndks2555vn-sudo/Re-mote-Launcher/releases/latest) and install it from
 a USB drive.
 
-Then open **Re-mote Launcher** once from the box's app list:
+Then open **Re-mote Launcher** once from the box's app list. While its screen is open, Re-mote on
+your iPhone connects to it. Each row says **On** or **Set Up**; choose one to see its steps:
 
-- **Allow Now Playing** lets it read what apps share with the system for their own playback
-  controls. It never reads your notifications.
-- **Allow Sleep Timer** lets the Sleep Timer turn the box off. That's all it can do.
+- **Now Playing** lets it read what apps share with the system for their own playback controls. It
+  never reads your notifications.
+- **Sleep Timer** lets the Sleep Timer turn the box off. That's all it can do.
+- **Re-mote Helper** (optional) is for TVs and boxes that are missing those settings. It's an
+  accessibility service that sees which app is open, turns the screen off for the Sleep Timer
+  (Android 9 and later) and takes a picture of the screen for Now Playing (Android 11 and later). It
+  can't read text or see what you type, and never presses anything.
 
-With ADB debugging on for the box in Re-mote, Re-mote allows both by itself.
+With ADB debugging on for the box in Re-mote, Re-mote allows the first two by itself.
 
 ## Updates
 
