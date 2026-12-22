@@ -1,0 +1,100 @@
+# Re-mote Privacy Policy
+
+Effective December 22, 2026
+
+This policy covers **Re-mote**, the remote control app for iPhone and Apple Watch, and **Re-mote Launcher**, its optional free helper app for Android TV devices.
+
+## In short
+
+- We don't collect your personal information. We have no server, and nothing is sent to us.
+- There are no ads, analytics or tracking.
+- You don't need an account.
+- Your settings stay on your devices.
+
+## What stays on your iPhone
+
+Re-mote saves what it needs to work:
+
+- your rooms, devices, layouts, apps and settings
+- the names and network addresses of the devices you add, and the pairing codes or keys that let Re-mote control them
+- pictures you choose for backgrounds, devices or buttons
+- artwork and app icons it has already looked up
+- a list of recent connection problems, which leaves your iPhone only if you copy and share it
+
+Apple Watch and the Home Screen widgets get the parts they need from Re-mote on your iPhone.
+
+If your iPhone is backed up to iCloud or a computer, this information can be part of that backup, under Apple's terms.
+
+## Your home network
+
+Re-mote asks for Local Network access so it can find and control the devices on your Wi-Fi. Button presses, text you type for the TV and what's playing go directly between your iPhone and those devices. We can't see any of it.
+
+Your TVs, streaming devices, consoles and speakers have their own privacy policies, and so do the apps you open on them.
+
+## When Re-mote uses the internet
+
+Re-mote contacts these services only to provide a feature:
+
+| Service | What is sent | Why |
+| --- | --- | --- |
+| Apple (iTunes Search) | A title and its artist, or an app's name | Artwork, song details and app icons |
+| YouTube | A title and its channel, or a video's ID | Video thumbnails and trailers |
+| Wikipedia | A title | Movie details and pictures |
+| TVmaze | A title | TV show details and pictures |
+| Google Play | An Android app's package name | The app's name and icon |
+| Microsoft Store | A game or app's name or ID | Xbox names and box art |
+| Microsoft and Xbox Live | Your sign-in, if you choose to sign in, and Xbox commands | Xbox power and Quick Launch |
+
+We don't add your name, email address or any ID of our own to artwork and detail lookups. Like any website, these services can see your internet address, and they handle requests under their own privacy policies.
+
+## Microsoft sign-in
+
+Signing in is optional and only for Xbox owners. You enter your password on Microsoft's own page, so Re-mote never sees it. Re-mote keeps the sign-in key Microsoft gives it in your iPhone's Keychain, and uses it only with Microsoft's services and your console.
+
+To remove it, sign out in Re-mote's Xbox settings. You can also remove Re-mote's access in your Microsoft account.
+
+## Purchases
+
+Re-mote Pro is sold by Apple. We never see your payment details. Re-mote only checks with Apple whether Re-mote Pro has been bought.
+
+## Siri, Shortcuts and photos
+
+Siri requests are handled by Apple under Apple's privacy policy. When you pick a picture, Re-mote gets only the one you chose, not your photo library, and the picture is not uploaded.
+
+## Backup files you make
+
+Back Up & Restore makes a file with your rooms, devices, settings and pictures. It can also hold the keys that let Re-mote control some of your devices, so keep it somewhere private. You decide where it goes. It doesn't include your Microsoft sign-in.
+
+## Re-mote Launcher
+
+Re-mote Launcher is optional and runs on your TV or streaming device. It shares these with Re-mote over your home network:
+
+- the list of apps on the device, with their icons
+- what is playing, if you allow Now Playing. Android calls this notification access, but Re-mote Launcher doesn't read your notifications
+- which app is open and a picture of the screen for Now Playing, if you turn on Re-mote Helper. It doesn't read text on the screen or see what you type
+
+What's playing and pictures of the screen are only given to an iPhone that has the key Re-mote set up. On some devices, the app list is shared without a key for a few minutes, only on your home network. None of this is sent to us.
+
+Re-mote Launcher uses the internet only to check GitHub for a newer version and download it if you ask. GitHub can see the device's internet address when it does.
+
+## Crash reports
+
+If you've chosen to share app analytics with developers in your iPhone's settings, or you use TestFlight, Apple may give us crash reports, usage statistics and any feedback you send. You can turn off sharing in the iPhone's Settings, under Privacy & Security.
+
+## Children
+
+Re-mote isn't directed at children, and we don't knowingly collect information from anyone, including children.
+
+## Deleting your information
+
+We hold no information about you, so there is nothing for us to delete. To clear what is on your iPhone, sign out of Microsoft in Re-mote if you signed in, then delete the app. Also delete any backup files you saved. On your TV, uninstall Re-mote Launcher.
+
+## Changes
+
+If this policy changes, the new version will be on this page with a new date.
+
+## Contact
+
+Questions about privacy? [Open an issue on this page's GitHub project](https://github.com/ndks2555vn-sudo/Re-mote-Launcher/issues). Issues are public, so please leave out personal information.
+
+Re-mote is an independent app and isn't affiliated with the companies named here.
