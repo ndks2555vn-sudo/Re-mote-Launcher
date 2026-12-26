@@ -1,6 +1,6 @@
 # Re-mote Privacy Policy
 
-Effective December 22, 2026
+Effective December 26, 2026
 
 This policy covers **Re-mote**, the remote control app for iPhone and Apple Watch, and **Re-mote Launcher**, its optional free helper app for Android TV devices.
 
@@ -38,14 +38,23 @@ Re-mote contacts these services only to provide a feature:
 | Service | What is sent | Why |
 | --- | --- | --- |
 | Apple (iTunes Search) | A title and its artist, or an app's name | Artwork, song details and app icons |
-| YouTube | A title and its channel, or a video's ID | Video thumbnails and trailers |
+| YouTube (YouTube API Services) | A title and its channel, or a video's ID, only if you turn on video descriptions | Video descriptions, chapters and pictures |
 | Wikipedia | A title | Movie details and pictures |
 | TVmaze | A title | TV show details and pictures |
-| Google Play | An Android app's package name | The app's name and icon |
 | Microsoft Store | A game or app's name or ID | Xbox names and box art |
 | Microsoft and Xbox Live | Your sign-in, if you choose to sign in, and Xbox commands | Xbox power and Quick Launch |
 
 We don't add your name, email address or any ID of our own to artwork and detail lookups. Like any website, these services can see your internet address, and they handle requests under their own privacy policies.
+
+Versions of Re-mote from before this policy's date looked up video details on YouTube's website, and app icons on Google Play.
+
+Tapping Trailer opens a search in YouTube, where YouTube's own policies apply.
+
+## YouTube
+
+Re-mote uses YouTube API Services to show a video's description. It's off until you turn it on in Now Playing or in Settings › Credits, and you can turn it off there at any time. By using it, you agree to the [YouTube Terms of Service](https://www.youtube.com/t/terms). Google handles these requests under the [Google Privacy Policy](https://policies.google.com/privacy).
+
+Re-mote doesn't ask for your YouTube or Google account, and has no access to it. What YouTube answers is kept on your iPhone only to show what's playing, is cleared the next time you open Re-mote after it's old, and isn't shared with us or anyone else.
 
 ## Microsoft sign-in
 
@@ -95,6 +104,6 @@ If this policy changes, the new version will be on this page with a new date.
 
 ## Contact
 
-Questions about privacy? [Open an issue on this page's GitHub project](https://github.com/ndks2555vn-sudo/Re-mote-Launcher/issues). Issues are public, so please leave out personal information.
+Questions about privacy or Re-mote? [Open an issue on this page's GitHub project](https://github.com/ndks2555vn-sudo/Re-mote-Launcher/issues). Issues are public, so please leave out personal information.
 
 Re-mote is an independent app and isn't affiliated with the companies named here.
