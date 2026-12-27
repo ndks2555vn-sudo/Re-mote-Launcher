@@ -46,15 +46,17 @@ Re-mote contacts these services only to provide a feature:
 
 We don't add your name, email address or any ID of our own to artwork and detail lookups. Like any website, these services can see your internet address, and they handle requests under their own privacy policies.
 
-Versions of Re-mote from before this policy's date looked up video details on YouTube's website, and app icons on Google Play.
+Versions of Re-mote from before this policy's date looked up video details on YouTube's website, and app icons on Google Play. Re-mote Launcher 2.0 and earlier could look up video details there too, only when one of those versions asked.
 
 Tapping Trailer opens a search in YouTube, where YouTube's own policies apply.
 
 ## YouTube
 
-Re-mote uses YouTube API Services to show a video's description. It's off until you turn it on in Now Playing or in Settings › Credits, and you can turn it off there at any time. By using it, you agree to the [YouTube Terms of Service](https://www.youtube.com/t/terms). Google handles these requests under the [Google Privacy Policy](https://policies.google.com/privacy).
+Re-mote uses YouTube API Services to show a video's description. It's off until you turn it on in Now Playing or in Settings › Credits, and you can turn it off there at any time. By using it, you agree to the [YouTube Terms of Service](https://www.youtube.com/t/terms). Google handles these requests under the [Google Privacy Policy](https://www.google.com/policies/privacy). Re-mote's [Terms of Use](TERMS.md) apply too.
 
-Re-mote doesn't ask for your YouTube or Google account, and has no access to it. What YouTube answers is kept on your iPhone only to show what's playing, is cleared the next time you open Re-mote after it's old, and isn't shared with us or anyone else.
+Re-mote doesn't ask for your YouTube or Google account, and has no access to it. You can see which apps do have access, and remove it, on [Google's security settings page](https://security.google.com/settings/security/permissions).
+
+What YouTube answers is kept on your iPhone only to show what's playing, and isn't shared with us or anyone else. It's cleared when you turn video descriptions off, and the next time you open Re-mote after it's more than a few hours old.
 
 ## Microsoft sign-in
 

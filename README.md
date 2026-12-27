@@ -49,4 +49,4 @@ Re-mote Launcher only talks to Re-mote on your home Wi-Fi, and only answers the 
 up with a key. It sends nothing anywhere else; the only thing it fetches from the internet is the
 update check on this page.
 
-The full [privacy policy](PRIVACY.md) covers Re-mote and Re-mote Launcher.
+The full [privacy policy](PRIVACY.md) and the [terms of use](TERMS.md) cover Re-mote and Re-mote Launcher.
