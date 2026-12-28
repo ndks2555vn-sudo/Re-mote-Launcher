@@ -1,6 +1,6 @@
 # Re-mote Privacy Policy
 
-Effective December 26, 2026
+Effective December 27, 2026
 
 This policy covers **Re-mote**, the remote control app for iPhone and Apple Watch, and **Re-mote Launcher**, its optional free helper app for Android TV devices.
 
@@ -29,6 +29,8 @@ If your iPhone is backed up to iCloud or a computer, this information can be par
 
 Re-mote asks for Local Network access so it can find and control the devices on your Wi-Fi. Button presses, text you type for the TV and what's playing go directly between your iPhone and those devices. We can't see any of it.
 
+If you turn on ADB for a device, Re-mote can also take a picture of its screen, to find the button for lyrics or subtitles in an app when you ask for them on the TV. Your iPhone looks through that picture itself. The picture isn't kept or sent anywhere.
+
 Your TVs, streaming devices, consoles and speakers have their own privacy policies, and so do the apps you open on them.
 
 ## When Re-mote uses the internet
@@ -37,8 +39,9 @@ Re-mote contacts these services only to provide a feature:
 
 | Service | What is sent | Why |
 | --- | --- | --- |
-| Apple (iTunes Search) | A title and its artist, or an app's name | Artwork, song details and app icons |
+| Apple (iTunes Search) | A title and its artist | Artwork and song details |
 | YouTube (YouTube API Services) | A title and its channel, or a video's ID, only if you turn on video descriptions | Video descriptions, chapters and pictures |
+| LRCLIB | A song's title, artist, album and length, when you open its lyrics | Lyrics |
 | Wikipedia | A title | Movie details and pictures |
 | TVmaze | A title | TV show details and pictures |
 | Microsoft Store | A game or app's name or ID | Xbox names and box art |
@@ -82,7 +85,7 @@ Re-mote Launcher is optional and runs on your TV or streaming device. It shares 
 
 - the list of apps on the device, with their icons
 - what is playing, if you allow Now Playing. Android calls this notification access, but Re-mote Launcher doesn't read your notifications
-- which app is open and a picture of the screen for Now Playing, if you turn on Re-mote Helper. It doesn't read text on the screen or see what you type
+- which app is open and a picture of the screen for Now Playing, if you turn on Re-mote Helper. It also taps where you point with Re-mote. It doesn't read text on the screen or see what you type
 
 What's playing and pictures of the screen are only given to an iPhone that has the key Re-mote set up. On some devices, the app list is shared without a key for a few minutes, only on your home network. None of this is sent to us.
 
