@@ -44,7 +44,7 @@ Re-mote contacts these services only to provide a feature:
 | Wikipedia | A title | Movie details and pictures |
 | TVmaze | A title | TV show details and pictures |
 | Microsoft Store | A game or app's name or ID | Xbox names and box art, and what a game is about |
-| Microsoft and Xbox Live | Your sign-in, if you choose to sign in, and Xbox commands | Xbox power and Quick Launch |
+| Microsoft and Xbox Live | Your sign-in, if you choose to sign in, and Xbox commands | Xbox power, Quick Launch, and your achievements |
 
 We don't add your name, email address or any ID of our own to artwork and detail lookups. Like any website, these services can see your internet address, and they handle requests under their own privacy policies.
 
@@ -63,6 +63,8 @@ What YouTube answers is kept on your iPhone only to show what's playing, and isn
 ## Microsoft sign-in
 
 Signing in is optional and only for Xbox owners. You enter your password on Microsoft's own page, so Re-mote never sees it. Re-mote keeps the sign-in key Microsoft gives it in your iPhone's Keychain, and uses it only with Microsoft's services and your console.
+
+While a game is on, Re-mote asks Xbox Live for your own achievements in it, to show them to you. They aren't saved, and we never see them.
 
 To remove it, sign out in Re-mote's Xbox settings. You can also remove Re-mote's access in your Microsoft account.
 
