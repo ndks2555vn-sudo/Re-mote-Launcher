@@ -1,8 +1,8 @@
 # Re-mote Privacy Policy
 
-Effective December 27, 2026
+Effective December 30, 2026
 
-This policy covers **Re-mote**, the remote control app for iPhone and Apple Watch, and **Re-mote Launcher**, its optional free helper app for Android TV devices.
+This policy covers **Re-mote**, the remote control app for iPhone, iPad and Apple Watch, and **Re-mote Launcher**, its optional free helper app for Android TV devices. Where it says iPhone, it means your iPad too.
 
 ## In short
 
@@ -41,7 +41,6 @@ Re-mote contacts these services only to provide a feature:
 | --- | --- | --- |
 | Apple (iTunes Search) | A title and its artist | Artwork and song details |
 | YouTube (YouTube API Services) | A title and its channel, or a video's ID, only if you turn on video descriptions | Video descriptions, chapters and pictures |
-| LRCLIB | A song's title, artist, album and length, when you open its lyrics | Lyrics |
 | Wikipedia | A title | Movie details and pictures |
 | TVmaze | A title | TV show details and pictures |
 | Microsoft Store | A game or app's name or ID | Xbox names and box art |
@@ -95,13 +94,17 @@ Re-mote Launcher uses the internet only to check GitHub for a newer version and 
 
 If you've chosen to share app analytics with developers in your iPhone's settings, or you use TestFlight, Apple may give us crash reports, usage statistics and any feedback you send. You can turn off sharing in the iPhone's Settings, under Privacy & Security.
 
+## When you write to us
+
+If you email us, we get your email address and what you write. We use them only to answer you, and delete them when you ask.
+
 ## Children
 
 Re-mote isn't directed at children, and we don't knowingly collect information from anyone, including children.
 
 ## Deleting your information
 
-We hold no information about you, so there is nothing for us to delete. To clear what is on your iPhone, sign out of Microsoft in Re-mote if you signed in, then delete the app. Also delete any backup files you saved. On your TV, uninstall Re-mote Launcher.
+Apart from emails you've sent us, we hold no information about you, so there is nothing else for us to delete. To clear what is on your iPhone, sign out of Microsoft in Re-mote if you signed in, then delete the app. Also delete any backup files you saved. On your TV, uninstall Re-mote Launcher.
 
 ## Changes
 
@@ -109,6 +112,6 @@ If this policy changes, the new version will be on this page with a new date.
 
 ## Contact
 
-Questions about privacy or Re-mote? [Open an issue on this page's GitHub project](https://github.com/ndks2555vn-sudo/Re-mote-Launcher/issues). Issues are public, so please leave out personal information.
+Questions about privacy or Re-mote? Write to [bassettony95@gmail.com](mailto:bassettony95@gmail.com), or see the [support page](SUPPORT.md).
 
 Re-mote is an independent app and isn't affiliated with the companies named here.

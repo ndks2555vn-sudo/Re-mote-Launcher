@@ -1,8 +1,8 @@
 # Re-mote Terms of Use
 
-Effective December 26, 2026
+Effective December 30, 2026
 
-These terms cover **Re-mote**, the remote control app for iPhone and Apple Watch, and **Re-mote Launcher**, its optional free helper app for Android TV devices. By using them, you agree to these terms. If you don't agree, please don't use them.
+These terms cover **Re-mote**, the remote control app for iPhone, iPad and Apple Watch, and **Re-mote Launcher**, its optional free helper app for Android TV devices. By using them, you agree to these terms. If you don't agree, please don't use them.
 
 ## Apple's license
 
@@ -22,7 +22,7 @@ What works depends on each device, its maker and its apps. A device or app updat
 
 ## Re-mote Pro
 
-Re-mote Pro is a one-time purchase sold by Apple. You see the price before you buy. Restore Purchases brings it back on a new iPhone. Apple handles payments and refunds.
+Re-mote Pro is a one-time purchase sold by Apple. You see the price before you buy. It works on your iPhones and iPads with the same Apple Account, and Restore Purchases brings it back on a new one. Apple handles payments and refunds.
 
 ## Re-mote Launcher
 
@@ -34,6 +34,6 @@ If these terms change, the new version will be on this page with a new date.
 
 ## Contact
 
-Questions? [Open an issue on this page's GitHub project](https://github.com/ndks2555vn-sudo/Re-mote-Launcher/issues). Issues are public, so please leave out personal information.
+Questions? Write to [bassettony95@gmail.com](mailto:bassettony95@gmail.com).
 
 Re-mote is an independent app and isn't affiliated with, or endorsed by, the companies named here. YouTube is a trademark of Google LLC.

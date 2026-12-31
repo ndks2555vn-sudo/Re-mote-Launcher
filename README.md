@@ -2,7 +2,7 @@
 
 # Re-mote Launcher
 
-A small free helper for **Re-mote**, the universal remote for iPhone. Install it on a Google TV,
+A small free helper for **Re-mote**, the universal remote for iPhone and iPad. Install it on a Google TV,
 Android TV or Fire TV box, and Re-mote can:
 
 - open the box's built-in apps from Quick Launch,
@@ -56,3 +56,7 @@ up with a key. It sends nothing anywhere else; the only thing it fetches from th
 update check on this page.
 
 The full [privacy policy](PRIVACY.md) and the [terms of use](TERMS.md) cover Re-mote and Re-mote Launcher.
+
+## Questions
+
+See the [support page](SUPPORT.md), or write to [bassettony95@gmail.com](mailto:bassettony95@gmail.com).
