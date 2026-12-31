@@ -33,7 +33,7 @@ In Re-mote, open **Settings › What Works on Your Devices**. It has a table for
 
 ### I bought Re-mote Pro and don't see it
 
-Open **Settings › Re-mote Pro** in Re-mote and tap **Restore Purchases**. Use the same Apple Account you bought it with. It's one purchase for your iPhones and iPads, and it works with Family Sharing.
+Open **Settings › Re-mote Pro** in Re-mote and tap **Restore Purchases**. Use the same Apple Account you bought it with. It's one purchase for your iPhones and iPads.
 
 ### Can I get a refund?
 
