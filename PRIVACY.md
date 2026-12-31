@@ -43,7 +43,7 @@ Re-mote contacts these services only to provide a feature:
 | YouTube (YouTube API Services) | A title and its channel, or a video's ID, only if you turn on video descriptions | Video descriptions, chapters and pictures |
 | Wikipedia | A title | Movie details and pictures |
 | TVmaze | A title | TV show details and pictures |
-| Microsoft Store | A game or app's name or ID | Xbox names and box art |
+| Microsoft Store | A game or app's name or ID | Xbox names and box art, and what a game is about |
 | Microsoft and Xbox Live | Your sign-in, if you choose to sign in, and Xbox commands | Xbox power and Quick Launch |
 
 We don't add your name, email address or any ID of our own to artwork and detail lookups. Like any website, these services can see your internet address, and they handle requests under their own privacy policies.
