@@ -1,6 +1,6 @@
 # Re-mote Privacy Policy
 
-Effective December 30, 2026
+Effective January 1, 2027
 
 This policy covers **Re-mote**, the remote control app for iPhone, iPad and Apple Watch, and **Re-mote Launcher**, its optional free helper app for Android TV devices. Where it says iPhone, it means your iPad too.
 
@@ -18,7 +18,8 @@ Re-mote saves what it needs to work:
 - your rooms, devices, layouts, apps and settings
 - the names and network addresses of the devices you add, and the pairing codes or keys that let Re-mote control them
 - pictures you choose for backgrounds, devices or buttons
-- artwork and app icons it has already looked up
+- artwork, app icons and channel logos it has already looked up
+- the TV channels you give a star, and the last few you watched
 - a list of recent connection problems, which leaves your iPhone only if you copy and share it
 
 Apple Watch and the Home Screen widgets get the parts they need from Re-mote on your iPhone.
@@ -41,7 +42,8 @@ Re-mote contacts these services only to provide a feature:
 | --- | --- | --- |
 | Apple (iTunes Search) | A title and its artist | Artwork and song details |
 | YouTube (YouTube API Services) | A title and its channel, or a video's ID, only if you turn on video descriptions | Video descriptions, chapters and pictures |
-| Wikipedia | A title | Movie details and pictures |
+| Wikipedia | A title | Details and pictures of movies and events |
+| Wikimedia Commons | Which TV channel's logo to show | TV channels' logos |
 | TVmaze | A title | TV show details and pictures |
 | Microsoft Store | A game or app's name or ID | Xbox names and box art, and what a game is about |
 | Microsoft and Xbox Live | Your sign-in, if you choose to sign in, and Xbox commands | Xbox power, Quick Launch, and your achievements |
